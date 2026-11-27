@@ -1,6 +1,7 @@
 return {
   {
     "nvim-treesitter/nvim-treesitter",
+    dir = vim.fn.stdpath "data" .. "/lazy/nvim-treesitter",
     branch = "main",
     lazy = vim.fn.argc(-1) == 0, -- load treesitter immediately when opening a file from the cmdline
     event = "User File",

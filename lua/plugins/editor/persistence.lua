@@ -1,5 +1,6 @@
 return {
   "folke/persistence.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/persistence.nvim",
   event = "BufReadPre", -- this will only start session saving when an actual file was opened
   opts = {
     branch = true, -- use git branch to save session

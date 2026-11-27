@@ -1,5 +1,6 @@
 return {
   "folke/todo-comments.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/todo-comments.nvim",
   cmd = { "TodoTrouble", "TodoTelescope", "TodoLocList", "TodoQuickFix" },
   event = "User File",
   opts = {},

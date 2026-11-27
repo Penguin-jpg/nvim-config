@@ -1,5 +1,6 @@
 return {
   "rachartier/tiny-inline-diagnostic.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/tiny-inline-diagnostic.nvim",
   event = "User File",
   priority = 1000,
   opts = {

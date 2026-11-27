@@ -1,51 +1,20 @@
 return {
   "jake-stewart/multicursor.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/multicursor.nvim",
   event = "User File",
   branch = "1.0",
   config = function()
     local mc = require "multicursor-nvim"
-    local function map(mode, lhs, rhs, desc)
-      vim.keymap.set(mode, lhs, rhs, { desc = desc })
-    end
+    local function map(mode, lhs, rhs, desc) vim.keymap.set(mode, lhs, rhs, { desc = desc }) end
     mc.setup()
 
-    map(
-      { "n", "v" },
-      "<C-Down>",
-      function() mc.lineAddCursor(1) end,
-      "Add a cursor below"
-    )
+    map({ "n", "v" }, "<C-Down>", function() mc.lineAddCursor(1) end, "Add a cursor below")
 
-    map(
-      { "n", "v" },
-      "<C-Up>",
-      function() mc.lineAddCursor(-1) end,
-      "Add a cursor above"
-    )
-    map(
-      { "n", "v" },
-      "<C-n>",
-      function() mc.matchAddCursor(1) end,
-      "Add a cursor and jump to next word"
-    )
-    map(
-      { "n", "v" },
-      "<Leader>mn",
-      function() mc.matchSkipCursor(1) end,
-      "Skip to next word"
-    )
-    map(
-      { "n", "v" },
-      "<C-p>",
-      function() mc.matchAddCursor(-1) end,
-      "Add a cursor and jump to previous word"
-    )
-    map(
-      { "n", "v" },
-      "<Leader>mp",
-      function() mc.matchSkipCursor(-1) end,
-      "Skip to previous word"
-    )
+    map({ "n", "v" }, "<C-Up>", function() mc.lineAddCursor(-1) end, "Add a cursor above")
+    map({ "n", "v" }, "<C-n>", function() mc.matchAddCursor(1) end, "Add a cursor and jump to next word")
+    map({ "n", "v" }, "<Leader>mn", function() mc.matchSkipCursor(1) end, "Skip to next word")
+    map({ "n", "v" }, "<C-p>", function() mc.matchAddCursor(-1) end, "Add a cursor and jump to previous word")
+    map({ "n", "v" }, "<Leader>mp", function() mc.matchSkipCursor(-1) end, "Skip to previous word")
     map({ "n", "v" }, "<C-A>", mc.matchAllAddCursors, "Add all matches")
     map({ "n", "v" }, "<C-Left>", mc.prevCursor, "Switch to previous cursor")
     map({ "n", "v" }, "<C-Right>", mc.nextCursor, "Switch to next cursor")
@@ -73,18 +42,8 @@ return {
         mc.addCursor()
       end
     end, "Lock other cursors")
-    map(
-      "v",
-      "<Leader>mt",
-      function() mc.transposeCursors(1) end,
-      "Rotate content right"
-    )
-    map(
-      "v",
-      "<Leader>mT",
-      function() mc.transposeCursors(-1) end,
-      "Rotate content left"
-    )
+    map("v", "<Leader>mt", function() mc.transposeCursors(1) end, "Rotate content right")
+    map("v", "<Leader>mT", function() mc.transposeCursors(-1) end, "Rotate content left")
     map("v", "I", mc.insertVisual, "Insert for each line of selections")
     map("v", "A", mc.appendVisual, "Append for each line of selections")
 

@@ -1,5 +1,6 @@
 return {
   "MeanderingProgrammer/render-markdown.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/render-markdown.nvim",
   ft = "markdown",
   cmd = "RenderMarkdown",
   opts = {

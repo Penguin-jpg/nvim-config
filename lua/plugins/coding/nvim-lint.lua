@@ -1,5 +1,6 @@
 return {
   "mfussenegger/nvim-lint",
+  dir = vim.fn.stdpath "data" .. "/lazy/nvim-lint",
   event = { "BufWritePost", "BufReadPost", "InsertLeave" },
   config = function(_, opts)
     local lint = require "lint"

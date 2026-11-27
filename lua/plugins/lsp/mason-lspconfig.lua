@@ -1,5 +1,6 @@
 return {
   "mason-org/mason-lspconfig.nvim", -- MUST be set up before `nvim-lspconfig`
+  dir = vim.fn.stdpath "data" .. "/lazy/mason-lspconfig.nvim",
   dependencies = { "mason-org/mason.nvim" },
   event = "User File",
   cmd = { "LspInstall", "LspUninstall" },

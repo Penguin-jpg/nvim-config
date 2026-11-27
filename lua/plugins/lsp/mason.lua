@@ -1,5 +1,6 @@
 return {
   "mason-org/mason.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/mason.nvim",
   cmd = {
     "Mason",
     "MasonInstall",

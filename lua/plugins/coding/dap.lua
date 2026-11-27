@@ -1,6 +1,7 @@
 return {
   {
     "mfussenegger/nvim-dap",
+    dir = vim.fn.stdpath "data" .. "/lazy/nvim-dap",
     lazy = true,
     dependencies = {
       {
@@ -23,6 +24,7 @@ return {
       },
       {
         "igorlfs/nvim-dap-view",
+        dir = vim.fn.stdpath "data" .. "/lazy/nvim-dap-view",
         lazy = true,
         version = "1.*",
         ---@module 'dap-view'
@@ -119,6 +121,7 @@ return {
   },
   {
     "mfussenegger/nvim-dap-python",
+    dir = vim.fn.stdpath "data" .. "/lazy/nvim-dap-python",
     ft = "python",
     config = function(_, opts)
       local path = "~/.local/share/nvim/mason/packages/debugpy/venv/bin/python"

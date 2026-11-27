@@ -1,7 +1,9 @@
 return {
   "saghen/blink.pairs",
+  dir = vim.fn.stdpath "data" .. "/lazy/blink.pairs",
   version = "*",
-  build = "cargo build --release",
+  dependencies = "saghen/blink.lib",
+  build = function() require("blink.pairs").download():pwait(60000) end,
   event = "InsertEnter",
   opts = {
     mappings = {

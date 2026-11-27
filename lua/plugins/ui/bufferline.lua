@@ -1,5 +1,6 @@
 return {
   "akinsho/bufferline.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/bufferline.nvim",
   event = "User File",
   keys = {
     { "<Leader>bp", "<Cmd>BufferLinePick<CR>", desc = "Pick a buffer" },

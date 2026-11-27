@@ -6,6 +6,7 @@ end
 
 return {
   "folke/snacks.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/snacks.nvim",
   priority = 1000,
   lazy = false,
   opts = {

@@ -1,5 +1,6 @@
 return {
   "brenoprata10/nvim-highlight-colors",
+  dir = vim.fn.stdpath "data" .. "/lazy/nvim-highlight-colors",
   event = "User File",
   cmd = "HighlightColors",
   opts = {

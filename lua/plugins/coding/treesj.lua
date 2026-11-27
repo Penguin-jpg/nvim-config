@@ -1,5 +1,6 @@
 return {
   "Wansmer/treesj",
+  dir = vim.fn.stdpath "data" .. "/lazy/treesj",
   cmd = { "TSJToggle", "TSJSplit", "TSJJoin" },
   opts = {
     use_default_keymaps = false,

@@ -1,5 +1,6 @@
 return {
   "folke/trouble.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/trouble.nvim",
   Cmd = "Trouble",
   specs = { { "lewis6991/gitsigns.nvim", opts = { trouble = true } } },
   opts = function()

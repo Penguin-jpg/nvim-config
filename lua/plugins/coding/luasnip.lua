@@ -1,6 +1,7 @@
 -- snippet engine
 return {
   "L3MON4D3/LuaSnip",
+  dir = vim.fn.stdpath "data" .. "/lazy/LuaSnip",
   version = "v2.*",
   lazy = true,
   build = vim.fn.has "win32" == 0

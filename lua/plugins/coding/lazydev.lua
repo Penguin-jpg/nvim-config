@@ -2,6 +2,7 @@
 return {
   {
     "folke/lazydev.nvim",
+    dir = vim.fn.stdpath "data" .. "/lazy/lazydev.nvim",
     ft = "lua",
     cmd = "LazyDev",
     opts = {

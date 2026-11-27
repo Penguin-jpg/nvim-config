@@ -1,5 +1,6 @@
 return {
   "rachartier/tiny-cmdline.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/tiny-cmdline.nvim",
   config = function()
     require("vim._core.ui2").enable {}
     require("tiny-cmdline").setup {

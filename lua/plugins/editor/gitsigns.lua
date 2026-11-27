@@ -1,5 +1,6 @@
 return {
   "lewis6991/gitsigns.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/gitsigns.nvim",
   event = "User GitFile",
   opts = {
     signs = {
@@ -21,9 +22,7 @@ return {
     on_attach = function(buffer)
       local gs = require "gitsigns"
 
-      local function map(mode, l, r, desc)
-        vim.keymap.set(mode, l, r, { buffer = buffer, desc = desc })
-      end
+      local function map(mode, l, r, desc) vim.keymap.set(mode, l, r, { buffer = buffer, desc = desc }) end
 
       -- navigation
       map("n", "]h", function()

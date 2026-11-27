@@ -1,5 +1,6 @@
 return {
   "stevearc/conform.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/conform.nvim",
   lazy = true,
   dependencies = { "mason-org/mason.nvim" },
   event = "BufWritePre",

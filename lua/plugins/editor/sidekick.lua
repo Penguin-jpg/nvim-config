@@ -1,5 +1,6 @@
 return {
   "folke/sidekick.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/sidekick.nvim",
   event = "User File",
   opts = {
     cli = {

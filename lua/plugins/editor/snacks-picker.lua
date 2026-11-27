@@ -1,6 +1,7 @@
 return {
   {
     "folke/snacks.nvim",
+    dir = vim.fn.stdpath "data" .. "/lazy/snacks.nvim",
     opts = {
       picker = { ui_select = true, layout = { preset = "sidebar" } },
     },

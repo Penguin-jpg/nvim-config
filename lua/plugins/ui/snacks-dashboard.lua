@@ -3,6 +3,7 @@ local get_header = require("utils.ui").get_header
 
 return {
   "folke/snacks.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/snacks.nvim",
   opts = {
     dashboard = {
       preset = {

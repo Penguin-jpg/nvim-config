@@ -1,5 +1,6 @@
 return {
   "nvim-lualine/lualine.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/lualine.nvim",
   event = "VeryLazy",
   init = function()
     vim.g.lualine_laststatus = vim.opt.laststatus

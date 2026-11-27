@@ -1,5 +1,6 @@
 return {
   "folke/which-key.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/which-key.nvim",
   event = "VeryLazy",
   opts_extend = { "spec" },
   opts = {

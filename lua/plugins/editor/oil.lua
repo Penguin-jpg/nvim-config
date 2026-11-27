@@ -1,5 +1,6 @@
 return {
   "stevearc/oil.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/oil.nvim",
   cmd = "Oil",
   dependencies = { "nvim-mini/mini.icons" },
   opts = {

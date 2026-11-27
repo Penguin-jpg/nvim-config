@@ -1,5 +1,6 @@
 return {
   "catppuccin/nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/catppuccin",
   name = "catppuccin",
   lazy = true,
   priority = 1000,

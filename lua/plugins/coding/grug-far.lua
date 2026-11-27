@@ -1,5 +1,6 @@
 return {
   "MagicDuck/grug-far.nvim",
+  dir = vim.fn.stdpath "data" .. "/lazy/grug-far.nvim",
   cmd = { "GrugFar", "GrugFarWithin" },
   opts = {
     headerMaxWidth = 80,

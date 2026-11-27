@@ -2,6 +2,7 @@ local get_icon = require("utils.ui").get_icon
 
 return {
   "neovim/nvim-lspconfig",
+  dir = vim.fn.stdpath "data" .. "/lazy/nvim-lspconfig",
   dependencies = { "mason-org/mason.nvim", "neovim/nvim-lspconfig" },
   event = "User File",
   cmd = vim.fn.exists ":lsp" ~= 2 and { "LspInfo", "LspLog", "LspStart" } or nil,

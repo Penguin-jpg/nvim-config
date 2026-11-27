@@ -1,5 +1,6 @@
 return {
   "nvim-mini/mini.icons",
+  dir = vim.fn.stdpath "data" .. "/lazy/mini.icons",
   lazy = true,
   init = function()
     package.preload["nvim-web-devicons"] = function()

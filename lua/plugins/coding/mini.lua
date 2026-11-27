@@ -1,6 +1,7 @@
 return {
   {
     "nvim-mini/mini.surround",
+    dir = vim.fn.stdpath "data" .. "/lazy/mini.surround",
     opts = {
       n_lines = 200,
       mappings = {
@@ -25,6 +26,7 @@ return {
   },
   {
     "nvim-mini/mini.ai",
+    dir = vim.fn.stdpath "data" .. "/lazy/mini.ai",
     event = "User File",
     opts = function()
       -- define custom textobjects
