@@ -88,6 +88,13 @@ create_autocmd("FileType", {
   callback = function(args) vim.b[args.buf].view_activated = false end,
 })
 
+create_autocmd("FileType", {
+  desc = "Disable auto comment insertion",
+  group = "on_filetypes",
+  pattern = "*",
+  callback = function() vim.opt_local.formatoptions:remove { "c", "r", "o" } end,
+})
+
 -- prefer LSP folding if client supports it
 create_autocmd("LspAttach", {
   callback = function(args)

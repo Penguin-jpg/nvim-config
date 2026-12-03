@@ -83,7 +83,7 @@ return {
       desc = "Find notifications",
     },
     {
-      "<Leader>gB",
+      "<Leader>gb",
       function() Snacks.git.blame_line() end,
       desc = "Show git blame",
     },

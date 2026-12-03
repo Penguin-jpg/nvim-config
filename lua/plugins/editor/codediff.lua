@@ -5,4 +5,7 @@ return {
   cmd = "CodeDiff",
   dependencies = { "MunifTanjim/nui.nvim" },
   opts = {},
+  keys = {
+    { "<Leader>gd", "<Cmd>CodeDiff<CR>", desc = "Show diffview" },
+  },
 }
