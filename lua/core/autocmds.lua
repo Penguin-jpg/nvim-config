@@ -75,10 +75,7 @@ create_autocmd("FileType", {
   desc = "Enable wrap and spell for text like documents",
   group = "on_filetypes",
   pattern = { "gitcommit", "markdown", "text", "plaintext" },
-  callback = function()
-    vim.opt_local.wrap = true
-    vim.opt_local.spell = true
-  end,
+  callback = function() vim.opt_local.spell = true end,
 })
 
 create_autocmd("FileType", {
@@ -86,6 +83,13 @@ create_autocmd("FileType", {
   group = "on_filetypes",
   pattern = "oil",
   callback = function(args) vim.b[args.buf].view_activated = false end,
+})
+
+create_autocmd("FileType", {
+  desc = "Disable auto comment insertion",
+  group = "on_filetypes",
+  pattern = "*",
+  callback = function() vim.opt_local.formatoptions:remove { "c", "r", "o" } end,
 })
 
 -- prefer LSP folding if client supports it

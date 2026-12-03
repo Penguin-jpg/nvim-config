@@ -109,9 +109,4 @@ return {
       end
     end,
   },
-  {
-    "folke/ts-comments.nvim",
-    event = "User File",
-    opts = {},
-  },
 }
