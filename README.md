@@ -15,6 +15,10 @@ My personal Neovim config
   Rename-Item -Path $env:LOCALAPPDATA\nvim-data -NewName  $env:LOCALAPPDATA\nvim-data.bak
   git clone https://github.com/Penguin-jpg/nvim-config $env:LOCALAPPDATA\nvim
   nvim
+  git config --global merge.tool codediff
+  git config --global mergetool.codediff.cmd 'nvim "$MERGED" -c "CodeDiff --exit-on-close merge \"$MERGED\""'
+  git config --global diff.tool codediff
+  git config --global difftool.codediff.cmd 'nvim "$LOCAL" "$REMOTE" +"CodeDiff --exit-on-close file $LOCAL $REMOTE"'
   ```
 
 - Unix
@@ -24,6 +28,10 @@ My personal Neovim config
   mv ~/.local/share/nvim ~/.local/share/nvim.bak
   git clone https://github.com/Penguin-jpg/nvim-config ~/.config/nvim
   nvim
+  git config --global merge.tool codediff
+  git config --global mergetool.codediff.cmd 'nvim "$MERGED" -c "CodeDiff --exit-on-close merge \"$MERGED\""'
+  git config --global diff.tool codediff
+  git config --global difftool.codediff.cmd 'nvim "$LOCAL" "$REMOTE" +"CodeDiff --exit-on-close file $LOCAL $REMOTE"'
   ```
 
 ## Dependency
