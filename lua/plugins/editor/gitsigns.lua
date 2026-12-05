@@ -50,8 +50,8 @@ return {
       map("n", "<leader>ghu", gs.undo_stage_hunk, "Undo stage hunk")
       map("n", "<leader>ghR", gs.reset_buffer, "Reset buffer")
       map("n", "<leader>ghp", gs.preview_hunk_inline, "Preview hunk inline")
-      map("n", "<leader>ghb", function() gs.blame_line { full = true } end, "Blame line")
-      map("n", "<leader>ghB", function() gs.blame() end, "Blame buffer")
+      map("n", "<leader>gb", function() gs.blame_line { full = true } end, "Blame line")
+      map("n", "<leader>gB", function() gs.blame() end, "Blame buffer")
       map("n", "<leader>ghd", gs.diffthis, "Diff this")
       map("n", "<leader>ghD", function() gs.diffthis "~" end, "Diff this ~")
 
