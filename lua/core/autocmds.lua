@@ -75,7 +75,10 @@ create_autocmd("FileType", {
   desc = "Enable wrap and spell for text like documents",
   group = "on_filetypes",
   pattern = { "gitcommit", "markdown", "text", "plaintext" },
-  callback = function() vim.opt_local.spell = true end,
+  callback = function()
+    vim.opt_local.wrap = true
+    vim.opt_local.spell = true
+  end,
 })
 
 create_autocmd("FileType", {

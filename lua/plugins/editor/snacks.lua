@@ -82,11 +82,6 @@ return {
       desc = "Find notifications",
     },
     {
-      "<Leader>gb",
-      function() Snacks.git.blame_line() end,
-      desc = "Show git blame",
-    },
-    {
       "<Leader>go",
       function() Snacks.gitbrowse() end,
       desc = "Open github repo in browser",
